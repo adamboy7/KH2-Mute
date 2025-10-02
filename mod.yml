@@ -4,6 +4,7 @@ description: Mute all music, please don't demonetize.
 
 assets:
 - name: bgm\music050.win32.scd #First music file
+  game: "kh2"
   method: copy
   source:
   - name: dummy.scd #Muted audio file
@@ -418,4 +419,5 @@ assets:
 - name: remastered\map\dc01.map\-33.dds
   method: copy
   source:
+
   - name: dummy.scd
